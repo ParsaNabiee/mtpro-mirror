@@ -33,7 +33,7 @@ jobs:
               "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
               "Accept-Language": "en-US,en;q=0.9",
           }
-          LINK = re.compile(r"(?:tg://|https?://t\.me/)proxy\?([^\"'<>\s]+)", re.I)
+          LINK = re.compile(r"proxy\?([^\"'<>\s]*server=[^\"'<>\s]+)", re.I)
           POST = re.compile(r'data-post="%s/(\d+)"' % re.escape(CHANNEL), re.I)
 
           def fetch(url):
@@ -87,11 +87,9 @@ jobs:
               if page == 0:
                   print("bytes:", len(body))
                   print("'proxy?' count:", body.count("proxy?"))
-                  print("'proxy%3F' count:", body.count("proxy%3F"))
-                  print("'پروکسی' count:", body.count("پروکسی"))
                   print("with proxies:", sum(1 for v in parsed.values() if v))
-                  i = body.find("پروکسی")
-                  print("SAMPLE:", body[max(0, i-400):i+600] if i != -1 else "no 'پروکسی' text found")
+                  i = body.find("proxy?")
+                  print("SAMPLE:", body[max(0, i - 300):i + 400] if i != -1 else "no 'proxy?' found")
               # ---------------------------------
 
               if not parsed:
