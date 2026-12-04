@@ -24,7 +24,7 @@ jobs:
           python3 - <<'PY'
           import html, re, time, urllib.parse, urllib.request
 
-          CHANNEL = "Moris_Proxy"
+          CHANNEL = "mtpro_xyz"
           LIMIT = 50          # never more than this many proxies in the file
           MAX_PAGES = 20      # safety limit on how far back we look
           OUT = "mtpro.new"
