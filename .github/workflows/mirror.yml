@@ -47,6 +47,15 @@ jobs:
                       time.sleep(3)
               return None
 
+          def unescape_all(s):
+              # links are double-escaped (&amp;amp;), so unescape until stable
+              for _ in range(3):
+                  t = html.unescape(s)
+                  if t == s:
+                      break
+                  s = t
+              return s
+
           def parse_page(body):
               """Return {message_id: [(host, port, secret), ...]} for one page."""
               result = {}
@@ -57,7 +66,7 @@ jobs:
                       continue
                   msg_id = int(m.group(1))
                   proxies = []
-                  text = html.unescape(chunk)
+                  text = unescape_all(chunk)
                   for lm in LINK.finditer(text):
                       q = urllib.parse.parse_qs(lm.group(1))
                       host = (q.get("server") or [""])[0].strip().lower().rstrip(".")
@@ -82,16 +91,6 @@ jobs:
               if body is None:
                   break
               parsed = parse_page(body)
-
-              # ---- DEBUG (first page only) ----
-              if page == 0:
-                  print("bytes:", len(body))
-                  print("'proxy?' count:", body.count("proxy?"))
-                  print("with proxies:", sum(1 for v in parsed.values() if v))
-                  i = body.find("proxy?")
-                  print("SAMPLE:", body[max(0, i - 300):i + 400] if i != -1 else "no 'proxy?' found")
-              # ---------------------------------
-
               if not parsed:
                   print("no messages on this page, stopping")
                   break
@@ -103,6 +102,7 @@ jobs:
               for mid in sorted(messages, reverse=True):
                   for p in messages[mid]:
                       seen.add(p)
+              print("unique proxies so far:", len(seen))
               if len(seen) >= LIMIT:
                   break
 
