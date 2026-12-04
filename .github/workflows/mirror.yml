@@ -1,0 +1,133 @@
+name: Mirror mtpro.xyz proxies
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror
+  cancel-in-progress: true
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the list and extract the proxies
+        run: |
+          python3 - <<'PY'
+          import html, json, re, sys, urllib.parse, urllib.request
+
+          # Where the list may be found. The first one that gives proxies is not enough:
+          # all of them are tried and the results are combined.
+          URLS = [
+              "https://mtpro.xyz/api/?type=mtproto",
+              "https://mtpro.xyz/mtproto",
+          ]
+          HEADERS = {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+              "Accept": "application/json,text/html;q=0.9,*/*;q=0.8",
+          }
+          LINK = re.compile(r"(?:tg://|https?://t\.me/)proxy\?([^\"'<>\s]+)", re.I)
+
+          found = {}
+
+          def add(host, port, secret):
+              try:
+                  host = str(host).strip()
+                  port = int(str(port).strip())
+                  secret = str(secret).strip()
+              except Exception:
+                  return
+              if host and secret and 0 < port < 65536:
+                  found.setdefault((host.lower(), port, secret), None)
+
+          def from_links(text):
+              text = text.replace("\\/", "/").replace("\\u0026", "&")
+              text = html.unescape(text)
+              n = 0
+              for m in LINK.finditer(text):
+                  q = urllib.parse.parse_qs(m.group(1))
+                  host = (q.get("server") or [""])[0]
+                  port = (q.get("port") or ["0"])[0]
+                  secret = (q.get("secret") or [""])[0]
+                  before = len(found)
+                  add(host, port, secret)
+                  n += len(found) - before
+              return n
+
+          def walk(obj):
+              if isinstance(obj, dict):
+                  low = {str(k).lower(): v for k, v in obj.items()}
+                  host = None
+                  for key in ("server", "host", "hostname", "ip", "address"):
+                      if low.get(key):
+                          host = low[key]
+                          break
+                  if host and low.get("port") and low.get("secret"):
+                      add(host, low["port"], low["secret"])
+                  for v in obj.values():
+                      walk(v)
+              elif isinstance(obj, list):
+                  for v in obj:
+                      walk(v)
+              elif isinstance(obj, str) and "proxy?" in obj:
+                  from_links(obj)
+
+          for url in URLS:
+              print("=== " + url)
+              try:
+                  req = urllib.request.Request(url, headers=HEADERS)
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      body = r.read().decode("utf-8", "replace")
+                      print("status:", r.status, "| type:", r.headers.get("Content-Type"), "| size:", len(body))
+              except Exception as e:
+                  print("FAILED:", e)
+                  continue
+              before = len(found)
+              try:
+                  walk(json.loads(body))
+              except Exception:
+                  pass
+              from_links(body)
+              print("proxies found in this response:", len(found) - before)
+              if len(found) == before:
+                  print("--- first 600 characters of the response ---")
+                  print(body[:600])
+                  # help to locate the real data address of a page that loads its list with JavaScript
+                  hints = sorted(set(re.findall(r"https?://[^\"'\s<>)]+", body)))
+                  hints = [h for h in hints if re.search(r"api|json|list|proxy|ajax|wp-json|data", h, re.I)]
+                  print("--- addresses in the page that may hold the list ---")
+                  for h in hints[:40]:
+                      print(h)
+                  for m in re.finditer(r"(fetch|XMLHttpRequest|ajax_url|\.get\()[^\n]{0,160}", body):
+                      print("script hint:", m.group(0)[:200])
+
+          print("TOTAL proxies:", len(found))
+          if not found:
+              print("Nothing found: the old mtpro.txt (if any) is kept.")
+              sys.exit(1)
+
+          with open("mtpro.txt", "w", encoding="utf-8") as f:
+              for host, port, secret in found:
+                  f.write("tg://proxy?server=%s&port=%d&secret=%s\n" % (host, port, secret))
+          print("mtpro.txt written")
+          PY
+
+      - name: Save the file in the repository
+        run: |
+          git config user.name "mirror-bot"
+          git config user.email "mirror-bot@users.noreply.github.com"
+          git add mtpro.txt
+          if git diff --cached --quiet; then
+            echo "No change since the last run."
+          else
+            git commit -m "Update proxy list"
+            git push
+          fi
