@@ -15,27 +15,16 @@ concurrency:
 jobs:
   mirror:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
-      - name: Download the list and extract the proxies
+      - name: Write the shared helper
         run: |
-          python3 - <<'PY'
-          import html, json, re, sys, urllib.parse, urllib.request
+          cat > /tmp/extract.py <<'PY'
+          import html, json, re, urllib.parse
 
-          # Where the list may be found. The first one that gives proxies is not enough:
-          # all of them are tried and the results are combined.
-          URLS = [
-              "https://mtpro.xyz/api/?type=mtproto",
-              "https://mtpro.xyz/mtproto",
-          ]
-          HEADERS = {
-              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-              "Accept": "application/json,text/html;q=0.9,*/*;q=0.8",
-          }
           LINK = re.compile(r"(?:tg://|https?://t\.me/)proxy\?([^\"'<>\s]+)", re.I)
-
           found = {}
 
           def add(host, port, secret):
@@ -51,16 +40,9 @@ jobs:
           def from_links(text):
               text = text.replace("\\/", "/").replace("\\u0026", "&")
               text = html.unescape(text)
-              n = 0
               for m in LINK.finditer(text):
                   q = urllib.parse.parse_qs(m.group(1))
-                  host = (q.get("server") or [""])[0]
-                  port = (q.get("port") or ["0"])[0]
-                  secret = (q.get("secret") or [""])[0]
-                  before = len(found)
-                  add(host, port, secret)
-                  n += len(found) - before
-              return n
+                  add((q.get("server") or [""])[0], (q.get("port") or ["0"])[0], (q.get("secret") or [""])[0])
 
           def walk(obj):
               if isinstance(obj, dict):
@@ -80,6 +62,40 @@ jobs:
               elif isinstance(obj, str) and "proxy?" in obj:
                   from_links(obj)
 
+          def process(text):
+              before = len(found)
+              try:
+                  walk(json.loads(text))
+              except Exception:
+                  pass
+              from_links(text)
+              return len(found) - before
+
+          def save(path):
+              with open(path, "w", encoding="utf-8") as f:
+                  for host, port, secret in found:
+                      f.write("tg://proxy?server=%s&port=%d&secret=%s\n" % (host, port, secret))
+          PY
+
+      - name: Try a plain download
+        run: |
+          python3 - <<'PY'
+          import re, sys, urllib.request
+          sys.path.insert(0, "/tmp")
+          import extract
+
+          HEADERS = {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+              "Accept": "application/json, text/plain, text/html, */*",
+              "Accept-Language": "en-US,en;q=0.9",
+              "Referer": "https://mtpro.xyz/mtproto",
+              "Origin": "https://mtpro.xyz",
+              "X-Requested-With": "XMLHttpRequest",
+          }
+          URLS = [
+              "https://mtpro.xyz/api/?type=mtproto",
+              "https://mtpro.xyz/mtproto",
+          ]
           for url in URLS:
               print("=== " + url)
               try:
@@ -90,38 +106,84 @@ jobs:
               except Exception as e:
                   print("FAILED:", e)
                   continue
-              before = len(found)
-              try:
-                  walk(json.loads(body))
-              except Exception:
-                  pass
-              from_links(body)
-              print("proxies found in this response:", len(found) - before)
-              if len(found) == before:
-                  print("--- first 600 characters of the response ---")
-                  print(body[:600])
-                  # help to locate the real data address of a page that loads its list with JavaScript
-                  hints = sorted(set(re.findall(r"https?://[^\"'\s<>)]+", body)))
-                  hints = [h for h in hints if re.search(r"api|json|list|proxy|ajax|wp-json|data", h, re.I)]
-                  print("--- addresses in the page that may hold the list ---")
-                  for h in hints[:40]:
-                      print(h)
-                  for m in re.finditer(r"(fetch|XMLHttpRequest|ajax_url|\.get\()[^\n]{0,160}", body):
-                      print("script hint:", m.group(0)[:200])
-
-          print("TOTAL proxies:", len(found))
-          if not found:
-              print("Nothing found: the old mtpro.txt (if any) is kept.")
-              sys.exit(1)
-
-          with open("mtpro.txt", "w", encoding="utf-8") as f:
-              for host, port, secret in found:
-                  f.write("tg://proxy?server=%s&port=%d&secret=%s\n" % (host, port, secret))
-          print("mtpro.txt written")
+              n = extract.process(body)
+              print("proxies found in this response:", n)
+              if n == 0:
+                  print("--- text around words that may point to the data ---")
+                  shown = 0
+                  for m in re.finditer(r"(Loading|last update|\.json|/api|api/|ajax|XMLHttpRequest|fetch\s*\(|mtproto\?|data-src|endpoint)", body, re.I):
+                      s = max(0, m.start() - 120)
+                      print("...", body[s:m.end() + 200].replace("\n", " "), "...")
+                      shown += 1
+                      if shown >= 14:
+                          break
+          print("TOTAL proxies:", len(extract.found))
+          if extract.found:
+              extract.save("mtpro.new")
+              print("mtpro.new written")
           PY
 
-      - name: Save the file in the repository
+      - name: Try with a real browser (only if the plain download found nothing)
         run: |
+          if [ -s mtpro.new ]; then echo "Already have proxies, browser not needed."; exit 0; fi
+          python3 -m pip install --quiet playwright
+          python3 -m playwright install --with-deps chromium > /dev/null
+          python3 - <<'PY'
+          import re, sys
+          sys.path.insert(0, "/tmp")
+          import extract
+          from playwright.sync_api import sync_playwright
+
+          seen = []
+          bodies = []
+
+          def on_response(resp):
+              try:
+                  url = resp.url
+                  ctype = resp.headers.get("content-type", "")
+                  if re.search(r"\.(png|jpe?g|gif|svg|webp|ico|woff2?|ttf|css)(\?|$)", url, re.I):
+                      return
+                  seen.append((resp.status, ctype.split(";")[0], url))
+                  if "json" in ctype or "text" in ctype or "javascript" in ctype:
+                      bodies.append((url, resp.text()))
+              except Exception:
+                  pass
+
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(user_agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+              page.on("response", on_response)
+              try:
+                  page.goto("https://mtpro.xyz/mtproto", wait_until="networkidle", timeout=60000)
+              except Exception as e:
+                  print("goto problem:", e)
+              page.wait_for_timeout(8000)
+              content = page.content()
+              links = page.eval_on_selector_all("a[href*='proxy?']", "els => els.map(e => e.href)")
+              browser.close()
+
+          print("requests seen by the browser (not images/fonts/css):")
+          for st, ct, url in seen[:60]:
+              print(" ", st, ct, url[:150])
+          n = extract.process(content)
+          for href in links:
+              n += extract.process(href)
+          for url, body in bodies:
+              n += extract.process(body)
+          print("links with proxy? on the page:", len(links))
+          print("TOTAL proxies:", len(extract.found))
+          if extract.found:
+              extract.save("mtpro.new")
+              print("mtpro.new written")
+          PY
+
+      - name: Check and save in the repository
+        run: |
+          if [ ! -s mtpro.new ]; then
+            echo "Nothing found: the old mtpro.txt (if there is one) is kept."
+            exit 1
+          fi
+          mv mtpro.new mtpro.txt
           git config user.name "mirror-bot"
           git config user.email "mirror-bot@users.noreply.github.com"
           git add mtpro.txt
