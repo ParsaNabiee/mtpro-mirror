@@ -1,4 +1,4 @@
-name: Mirror iMTProto proxies
+name: Mirror Moris_Proxy proxies
 
 on:
   workflow_dispatch:
@@ -24,10 +24,10 @@ jobs:
           python3 - <<'PY'
           import html, re, time, urllib.parse, urllib.request
 
-          CHANNEL = "iMTProto"
+          CHANNEL = "Moris_Proxy"
           LIMIT = 50          # never more than this many proxies in the file
           MAX_PAGES = 20      # safety limit on how far back we look
-          OUT = "imtproto.new"
+          OUT = "mtpro.new"
 
           HEADERS = {
               "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
@@ -60,7 +60,7 @@ jobs:
                   text = html.unescape(chunk)
                   for lm in LINK.finditer(text):
                       q = urllib.parse.parse_qs(lm.group(1))
-                      host = (q.get("server") or [""])[0].strip().lower()
+                      host = (q.get("server") or [""])[0].strip().lower().rstrip(".")
                       secret = (q.get("secret") or [""])[0].strip()
                       try:
                           port = int((q.get("port") or ["0"])[0])
@@ -88,7 +88,7 @@ jobs:
               messages.update(parsed)
               print("messages so far:", len(messages))
 
-              # count unique proxies collected so far, newest message first
+              # count unique proxies collected so far
               seen = set()
               for mid in sorted(messages, reverse=True):
                   for p in messages[mid]:
@@ -125,14 +125,14 @@ jobs:
 
       - name: Check and save in the repository
         run: |
-          if [ ! -s imtproto.new ]; then
-            echo "Nothing found: the old imtproto.txt (if there is one) is kept."
+          if [ ! -s mtpro.new ]; then
+            echo "Nothing found: the old mtpro.txt (if there is one) is kept."
             exit 1
           fi
-          mv imtproto.new imtproto.txt
+          mv mtpro.new mtpro.txt
           git config user.name "mirror-bot"
           git config user.email "mirror-bot@users.noreply.github.com"
-          git add imtproto.txt
+          git add mtpro.txt
           if git diff --cached --quiet; then
             echo "No change since the last run."
           else
