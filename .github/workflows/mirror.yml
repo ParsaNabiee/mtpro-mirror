@@ -82,60 +82,20 @@ jobs:
               if body is None:
                   break
               parsed = parse_page(body)
+
+              # ---- DEBUG (first page only) ----
+              if page == 0:
+                  print("bytes:", len(body))
+                  print("'proxy?' count:", body.count("proxy?"))
+                  print("'proxy%3F' count:", body.count("proxy%3F"))
+                  print("'پروکسی' count:", body.count("پروکسی"))
+                  print("with proxies:", sum(1 for v in parsed.values() if v))
+                  i = body.find("پروکسی")
+                  print("SAMPLE:", body[max(0, i-400):i+600] if i != -1 else "no 'پروکسی' text found")
+              # ---------------------------------
+
               if not parsed:
                   print("no messages on this page, stopping")
                   break
               messages.update(parsed)
-              print("messages so far:", len(messages))
-
-              # count unique proxies collected so far
-              seen = set()
-              for mid in sorted(messages, reverse=True):
-                  for p in messages[mid]:
-                      seen.add(p)
-              if len(seen) >= LIMIT:
-                  break
-
-              oldest = min(parsed)
-              if before is not None and oldest >= before:
-                  break
-              before = oldest
-
-          # Build the final list: newest messages first, no duplicates, max LIMIT
-          final = []
-          seen = set()
-          for mid in sorted(messages, reverse=True):
-              for p in messages[mid]:
-                  if p in seen:
-                      continue
-                  seen.add(p)
-                  final.append(p)
-                  if len(final) >= LIMIT:
-                      break
-              if len(final) >= LIMIT:
-                  break
-
-          print("TOTAL proxies kept:", len(final))
-          if final:
-              with open(OUT, "w", encoding="utf-8") as f:
-                  for host, port, secret in final:
-                      f.write("tg://proxy?server=%s&port=%d&secret=%s\n" % (host, port, secret))
-              print(OUT, "written")
-          PY
-
-      - name: Check and save in the repository
-        run: |
-          if [ ! -s mtpro.new ]; then
-            echo "Nothing found: the old mtpro.txt (if there is one) is kept."
-            exit 1
-          fi
-          mv mtpro.new mtpro.txt
-          git config user.name "mirror-bot"
-          git config user.email "mirror-bot@users.noreply.github.com"
-          git add mtpro.txt
-          if git diff --cached --quiet; then
-            echo "No change since the last run."
-          else
-            git commit -m "Update proxy list"
-            git push
-          fi
+              print("messages so far:",
