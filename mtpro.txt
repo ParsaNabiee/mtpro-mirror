@@ -2,7 +2,6 @@ tg://proxy?server=85.133.200.231&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
 tg://proxy?server=85.133.200.230&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
 tg://proxy?server=85.133.194.20&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
 tg://proxy?server=85.133.194.19&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
-tg://proxy?server=5.222.61.98&port=8443&secret=NICETOSEEYOUAAAAAAAAAA==
 tg://proxy?server=167.233.180.75&port=443&secret=dd6388a2003dedefc108787274e0899219
 tg://proxy?server=135.181.213.101&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=94.249.148.56&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -48,3 +47,4 @@ tg://proxy?server=87.248.149.45&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=87.248.144.218&port=8880&secret=dd1603010200010001fc030386e24c3add
 tg://proxy?server=212.108.98.20&port=443&secret=3RYDAQIAAQAB/AMDhuJMOt0
 tg://proxy?server=212.108.98.19&port=443&secret=3RYDAQIAAQAB/AMDhuJMOt0
+tg://proxy?server=91.107.156.46&port=8443&secret=104462821249bd7ac519130220c8dd09
