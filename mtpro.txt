@@ -1,3 +1,8 @@
+tg://proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=5.222.77.55&port=8443&secret=1603010200010001fc030386e24c3add
+tg://proxy?server=5.222.76.65&port=8443&secret=1603010200010001fc030386e24c3add
+tg://proxy?server=109.70.74.92&port=2087&secret=d711588a715dec832e4f21d88f9f292e
 tg://proxy?server=moon.fanzon.co.uk&port=2096&secret=ee79e344818749bd7ac519130220c25d096d6f6f6e2e66616e7a6f6e2e636f2e756b
 tg://proxy?server=about.roo3beh.blog&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.199.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -43,8 +48,3 @@ tg://proxy?server=2.31.167.56&port=443&secret=3XwriCLkIlaeUBznpiPeyKc
 tg://proxy?server=srv-spnmnu.mtshop.xyz&port=443&secret=ee9d9ef18e7913503689cfddc444782ebe646c2e676f6f676c652e636f6d
 tg://proxy?server=srv-pyibmm.nova-seacology-2.shop&port=443&secret=ee1fe78b9f487641571195c4af28b40351646c2e676f6f676c652e636f6d
 tg://proxy?server=85.133.200.155&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.200.154&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.200.153&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.200.152&port=2096&secret=79e344818749bd7ac519130220c25d09
-tg://proxy?server=85.133.200.149&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=82.27.116.170&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d
