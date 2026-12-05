@@ -1,3 +1,6 @@
+tg://proxy?server=85.133.200.235&port=443&secret=dd1603010200010001fc030386e24c3add
+tg://proxy?server=5.222.50.40&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
+tg://proxy?server=5.160.131.77&port=443&secret=eea8585826c5ccd1e3247b47a12ef2c77f7777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=87.248.149.221&port=8880&secret=dd1603010200010001fc030386e24c3add
 tg://proxy?server=85.133.200.237&port=443&secret=dd1603010200010001fc030386e24c3add
 tg://proxy?server=85.133.200.236&port=443&secret=dd1603010200010001fc030386e24c3add
@@ -45,6 +48,3 @@ tg://proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=5.222.77.55&port=8443&secret=1603010200010001fc030386e24c3add
 tg://proxy?server=5.222.76.65&port=8443&secret=1603010200010001fc030386e24c3add
-tg://proxy?server=moon.fanzon.co.uk&port=2096&secret=ee79e344818749bd7ac519130220c25d096d6f6f6e2e66616e7a6f6e2e636f2e756b
-tg://proxy?server=about.roo3beh.blog&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.199.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
