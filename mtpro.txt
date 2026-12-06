@@ -1,3 +1,7 @@
+tg://proxy?server=moon.meyntbal.my&port=2243&secret=dd89e344818749bd7ac121330220c25d09
+tg://proxy?server=85.133.200.185&port=443&secret=ee79e344818749bd7ac519130220c25d0963646e2e79656b74616e65742e636f6d
+tg://proxy?server=5.222.69.128&port=443&secret=3TSAhEzjBBE2DlAAAAAAAAA=
+tg://proxy?server=109.206.182.45&port=443&secret=ee2c900b86eb17e4d96361ded4fb40bf5a73657276696365706970652e7275
 tg://proxy?server=95.163.236.56&port=443&secret=ee90f3ca65ce6606b319b500da14b0de0874676261736531382e64796e752e6e6574
 tg://proxy?server=87.248.149.219&port=8880&secret=dd1603010200010001fc030386e24c3add
 tg://proxy?server=87.248.149.218&port=8880&secret=dd1603010200010001fc030386e24c3add
@@ -44,7 +48,3 @@ tg://proxy?server=5.222.50.40&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
 tg://proxy?server=5.160.131.77&port=443&secret=eea8585826c5ccd1e3247b47a12ef2c77f7777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=87.248.149.221&port=8880&secret=dd1603010200010001fc030386e24c3add
 tg://proxy?server=85.133.200.237&port=443&secret=dd1603010200010001fc030386e24c3add
-tg://proxy?server=85.133.200.236&port=443&secret=dd1603010200010001fc030386e24c3add
-tg://proxy?server=85.133.200.234&port=443&secret=dd1603010200010001fc030386e24c3add
-tg://proxy?server=85.133.200.233&port=443&secret=dd1603010200010001fc030386e24c3add
-tg://proxy?server=83.243.86.143&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
