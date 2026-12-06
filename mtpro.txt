@@ -1,4 +1,6 @@
-tg://proxy?server=mt3.telehelp.one&port=443&secret=ee87b91f08aada2a977e7aef5cc910d4446d74332e74656c6568656c702e6f6e65
+tg://proxy?server=91.98.96.0&port=8443&secret=104462821249bd7ac519130220c25d09
+tg://proxy?server=5.222.50.110&port=5777&secret=10400103324995b07c030386e886e7f1
+tg://proxy?server=109.70.74.231&port=2525&secret=ee0191a47b0c528db21b0b2010c0447f877777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=mahiyedarya.ir&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=m.nightanime.ir&port=40171&secret=9547749666f0e3d50fdf846b0d0171b9
 tg://proxy?server=join-to-maxvpn.maxvpn.me&port=443&secret=dda6f7b4e1a9d2bbd17d76fe91a0aa47a2
@@ -46,5 +48,3 @@ tg://proxy?server=109.70.74.158&port=443&secret=eee5e6fba456cee976d2b28af8e82f07
 tg://proxy?server=91.132.162.15&port=3256&secret=1b0e31656f978c008270b53db3c92521
 tg://proxy?server=87.248.149.203&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=84.200.33.167&port=8443&secret=979b4f71cc4ac3897a145f3554a0d803
-tg://proxy?server=65.21.159.11&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=65.21.156.231&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
