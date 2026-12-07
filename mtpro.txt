@@ -1,3 +1,11 @@
+tg://proxy?server=srv-anviee.iriririririririr.shop&port=443&secret=ee4983ba462c49fe3e6d4a9c1b17f7b2e9646c2e676f6f676c652e636f6d
+tg://proxy?server=asa.checker-server.ir&port=47381&secret=e7efc030e66ba2424ef4a5ab07f15e04
+tg://proxy?server=5.231.240.201&port=443&secret=ee60949de0752f4dfd4cfe0d596197ff6d7777772e6769746875622e636f6d
+tg://proxy?server=iran.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1
+tg://proxy?server=95.135.125.216&port=6&secret=dd1dab187b807c92e27db40492e329403a
+tg://proxy?server=94.237.5.204&port=443&secret=eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d
+tg://proxy?server=85.9.203.208&port=443&secret=eef7e60295a84a0e725ea8ec96e46ef67a73332e616d617a6f6e6177732e636f6d
+tg://proxy?server=140.233.177.242&port=2096&secret=ee85c237bbb675b459728bf63d1063c3e973332e616d617a6f6e6177732e636f6d
 tg://proxy?server=www.top-top.co.uk&port=8443&secret=o8E3Ib1m5GQlFJu1jMRlDA
 tg://proxy?server=94.249.148.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=94.130.111.235&port=1&secret=dd97ce971d58cd3e145381259136da3445
@@ -40,11 +48,3 @@ tg://proxy?server=85.133.200.241&port=1234&secret=ee1603010200010001fc030386e24c
 tg://proxy?server=5.222.39.169&port=443&secret=TVRQUk9YWS1TRUNSRVQhIQ
 tg://proxy?server=34.87.158.150&port=12432&secret=eeeaabea0b96a8e55f0f842afd282417d07777772e6d6963726f736f66742e636f6d
 tg://proxy?server=209.38.111.55&port=2096&secret=dd8508ae0305987fd48425f5499918e5ae
-tg://proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f
-tg://proxy?server=138.124.53.91&port=2053&secret=ee0abb63312b0cb8555df3a9385cc8bcde7275747562652e7275
-tg://proxy?server=85.133.200.251&port=1234&secret=ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d
-tg://proxy?server=85.133.200.250&port=1234&secret=ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d
-tg://proxy?server=85.133.200.245&port=1234&secret=ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d
-tg://proxy?server=85.133.200.243&port=1234&secret=ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d
-tg://proxy?server=43.254.166.183&port=26436&secret=ee506fc380971d770d9bb8b6c2f9c53b6a7777772e6d6963726f736f66742e636f6d
-tg://proxy?server=82.27.116.163&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d
