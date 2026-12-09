@@ -1,3 +1,12 @@
+tg://proxy?server=web.eldoradou.living&port=443&secret=10400103324995b07c030386e886e7f1
+tg://proxy?server=petros-iranim.qavi-tarin.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==
+tg://proxy?server=mokatebe-275hs.ramezan-83.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==
+tg://proxy?server=95.135.125.28&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==
+tg://proxy?server=82.152.132.109&port=443&secret=ee978dd4f788980ee1ceb515583c06d0f77570646174652e6d6963726f736f66742e636f6d
+tg://proxy?server=212.100.171.145&port=2096&secret=dd57fc8a8ecb0e864aef343c6450aa23e5
+tg://proxy?server=192.109.10.27&port=443&secret=eed5d643df65359ee8655aee5cb3b9b2d27570646174652e6d6963726f736f66742e636f6d
+tg://proxy?server=212.108.98.205&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
+tg://proxy?server=167.233.165.45&port=8443&secret=1603010200010001fc030386e24c3add
 tg://proxy?server=ravan-sayeh.ravangroup.xyz&port=443&secret=ee92fd0c5958376269ef294bd3bffa8e5e7777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=46.62.172.103&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=45.12.238.22&port=443&secret=eea339ca5cc76d3f7946a1356a63f0947d6d2e6265626f6f2e7275
@@ -39,12 +48,3 @@ tg://proxy?server=54.37.17.251&port=443&secret=ee11985e50ce5ca6ab48a4805eb490f1
 tg://proxy?server=46.38.233.231&port=443&secret=ee60255f3756112c304340ab9d7573a8
 tg://proxy?server=198.244.151.197&port=443&secret=ee156ecd530cf10c313b52ec63d09f4d
 tg://proxy?server=111.235.151.82&port=8880&secret=4b0f74a8f3906eb06221025b8885b569
-tg://proxy?server=85.133.219.30&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.219.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=212.108.98.97&port=2020&secret=FgMBAgABAAH8AwOG4kw63Q
-tg://proxy?server=srv-anviee.iriririririririr.shop&port=443&secret=ee4983ba462c49fe3e6d4a9c1b17f7b2e9646c2e676f6f676c652e636f6d
-tg://proxy?server=asa.checker-server.ir&port=47381&secret=e7efc030e66ba2424ef4a5ab07f15e04
-tg://proxy?server=5.231.240.201&port=443&secret=ee60949de0752f4dfd4cfe0d596197ff6d7777772e6769746875622e636f6d
-tg://proxy?server=iran.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1
-tg://proxy?server=95.135.125.216&port=6&secret=dd1dab187b807c92e27db40492e329403a
-tg://proxy?server=94.237.5.204&port=443&secret=eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d
