@@ -1,3 +1,12 @@
+tg://proxy?server=ravan-sayeh.ravangroup.xyz&port=443&secret=ee92fd0c5958376269ef294bd3bffa8e5e7777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=46.62.172.103&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=45.12.238.22&port=443&secret=eea339ca5cc76d3f7946a1356a63f0947d6d2e6265626f6f2e7275
+tg://proxy?server=85.133.194.10&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==
+tg://proxy?server=172.237.96.61&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=85.133.200.211&port=9443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=85.133.194.11&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==
+tg://proxy?server=62.238.17.107&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=148.251.77.154&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=45.135.194.173&port=443&secret=ee978011d78c33a3958d9b1017b17bee297777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=sop1.foodpatuy.ir&port=443&secret=3RBEYoISSb16xRkTAiDCXQk=
 tg://proxy?server=ravanai.ravangroup.xyz&port=443&secret=ee6ffa2a8edbac1d351fbf251aa372e1487777772e636c6f7564666c6172652e636f6d
@@ -39,12 +48,3 @@ tg://proxy?server=5.231.240.201&port=443&secret=ee60949de0752f4dfd4cfe0d596197ff
 tg://proxy?server=iran.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1
 tg://proxy?server=95.135.125.216&port=6&secret=dd1dab187b807c92e27db40492e329403a
 tg://proxy?server=94.237.5.204&port=443&secret=eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d
-tg://proxy?server=85.9.203.208&port=443&secret=eef7e60295a84a0e725ea8ec96e46ef67a73332e616d617a6f6e6177732e636f6d
-tg://proxy?server=140.233.177.242&port=2096&secret=ee85c237bbb675b459728bf63d1063c3e973332e616d617a6f6e6177732e636f6d
-tg://proxy?server=www.top-top.co.uk&port=8443&secret=o8E3Ib1m5GQlFJu1jMRlDA
-tg://proxy?server=94.249.148.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=94.130.111.235&port=1&secret=dd97ce971d58cd3e145381259136da3445
-tg://proxy?server=87.248.144.248&port=8880&secret=3YVnueAQY4Ci6UlkMQEyEhw
-tg://proxy?server=87.248.129.186&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d
-tg://proxy?server=62.238.74.139&port=22&secret=AAAAAAAAAAAAAAAAAAAAAA==
-tg://proxy?server=62.238.44.74&port=22&secret=AAAAAAAAAAAAAAAAAAAAAA==
