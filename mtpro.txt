@@ -1,3 +1,13 @@
+tg://proxy?server=p1.arvnovin.cv&port=443&secret=eea3a8259810d62ab8288549e2643c8bd07777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=82.22.40.157&port=443&secret=bee9e1dfa688087f34f9418a01800220
+tg://proxy?server=46.8.78.178&port=443&secret=eea3a8259810d62ab8288549e2643c8bd07777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=46.224.167.164&port=8880&secret=ee8661ac232043cdfc6455beac7cd16125736e6170702e6972
+tg://proxy?server=tg.veter-vpn.click&port=443&secret=83e8079788d28caf7f76b88e295ba451
+tg://proxy?server=moonriver.jlpokcu-6e3-cmc.ink&port=8443&secret=eeb8bc37ab31200fc39ffcbd38e9b4a7f9706574726f766963682e7275
+tg://proxy?server=85.133.204.20&port=8443&secret=NICETOMEETYOUAAAAAAAAA
+tg://proxy?server=5.222.26.27&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=45.4.196.62&port=443&secret=eec238aca798d6da675c5059a9145173f46976692e7275
+tg://proxy?server=37.49.227.53&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=176.117.107.199&port=443&secret=eede99f3b2fc6371daa982a94d4380b7c07570646174652e6d6963726f736f66742e636f6d
 tg://proxy?server=167.104.216.57&port=9450&secret=ddcdef77b395f912c0ec7237ba903ea0ee
 tg://proxy?server=www.digikala.com.forwarding-co.site&port=9009&secret=ee1603010200010001fc030386e24c3add7777772e646967696b616c612e636f6d
@@ -38,13 +48,3 @@ tg://proxy?server=91.99.169.183&port=8443&secret=dd104462821249bd7ac519130220c25
 tg://proxy?server=91.98.105.249&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=5.222.132.112&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=5.222.100.167&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=46.225.162.191&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=45.141.148.141&port=8444&secret=eed77c12c3f0c7c853f562bf01e30db0d7646c2e676f6f676c652e636f6d
-tg://proxy?server=188.40.68.169&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=178.83.45.149&port=2096&secret=ddec3abe3ef3eaf2e525852bf2eff55d5f
-tg://proxy?server=178.105.126.50&port=8880&secret=ee3038825c612925d62ab124e776630e287777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=155.103.68.117&port=2086&secret=eeb2fda2568ea0d8bc809d33752171c97c646c2e676f6f676c652e636f6d
-tg://proxy?server=yyfdchiyf.co.uk&port=443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=www.bookmarksman.ir&port=44300&secret=iORid5lJ237IiBMGYMQMdw==
-tg://proxy?server=w2s1.wrentrail.cfd&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56773273312e7772656e747261696c2e636664
-tg://proxy?server=baroonedarya.ir&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
