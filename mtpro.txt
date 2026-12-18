@@ -1,8 +1,11 @@
-tg://proxy?server=id.kafemusic.ir&port=443&secret=010010111001011101001Q
+tg://proxy?server=89.22.238.176&port=443&secret=dd5b0c39b910b34d85004e39e29d7399b7
+tg://proxy?server=85.133.196.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=85.133.196.75&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=82.27.116.168&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d
+tg://proxy?server=5.222.80.243&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=103.240.197.251&port=443&secret=4cf2670beb1cb831f13cfba2ebbc56a3
 tg://proxy?server=dl.aapks.app&port=443&secret=eeb9368cadbd8a756073e33cd2598dbef2646c2e6161706b732e617070
-tg://proxy?server=api.kafemusic.ir&port=443&secret=010010111001011101001w
 tg://proxy?server=5.222.105.239&port=47381&secret=e7efc030e66ba2424ef4a5ab07f15e04
-tg://proxy?server=213.176.115.209&port=443&secret=eeb370ed1430419d67e93c180f4e70337772323438372e7275
 tg://proxy?server=212.108.98.124&port=2020&secret=00000000000000000000000000000000
 tg://proxy?server=212.108.98.119&port=2020&secret=00000000000000000000000000000000
 tg://proxy?server=138.124.85.126&port=443&secret=ddbb352595d1db4ce48b1f7250c2dd0f35
@@ -45,6 +48,3 @@ tg://proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=5.222.113.249&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=213.155.15.53&port=44345&secret=ddd6fe041e8aca550b987d409c8c8e3ae9
 tg://proxy?server=194-63.aghaee.54-65-43-p.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==
-tg://proxy?server=193.23.212.114&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52786170692e6f7a6f6e2e7275
-tg://proxy?server=178.83.45.109&port=2096&secret=dd580c8ca4bb8d634c79992abba21ac696
-tg://proxy?server=107.161.86.86&port=443&secret=ee00000000000000000000000000000000636c6f7564666c6172652e636f6d
