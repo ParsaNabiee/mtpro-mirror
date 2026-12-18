@@ -1,3 +1,5 @@
+tg://proxy?server=proxy.by.nuvira.cx&port=443&secret=eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d
+tg://proxy?server=77.239.115.58&port=443&secret=9b6e088d503dc98d172ef49cc405f537
 tg://proxy?server=www.gaallery.garden&port=44300&secret=iORid5lJ237IiBMGYMQMdw==
 tg://proxy?server=rr.ourtune.loc.cc&port=8880&secret=eeec40c91774a234b3b916c8f99e83ab9c7777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=petros-iranim.qavi-tarin.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==
@@ -46,5 +48,3 @@ tg://proxy?server=107.182.185.91&port=443&secret=3175b50238dc453c7015aa03c46a6d3
 tg://proxy?server=85.133.219.42&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.219.41&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=5.222.34.43&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=206.1.102.239&port=443&secret=ee52ac286410e93cde22e5d01c82bf355a7777772e6e65746c656e2e636f6d2e7472
-tg://proxy?server=p1.arvnovin.cv&port=443&secret=eea3a8259810d62ab8288549e2643c8bd07777772e636c6f7564666c6172652e636f6d
