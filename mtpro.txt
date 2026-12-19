@@ -1,3 +1,10 @@
+tg://proxy?server=ash.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136173682e636f7276656c6c616e652e636f6d
+tg://proxy?server=194.77.220.5&port=2096&secret=dd172bdb94c6c46d2824011e1e6ee863f0
+tg://proxy?server=176.120.18.203&port=443&secret=eea81b58c0cf3ac30846d596262f9fffdd7777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=176.117.107.245&port=443&secret=ee288ee151179dabe4a847239c903f9e557777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=159.195.59.51&port=443&secret=eeec0d71275a60debd49a67b368a793810706574726f766963682e7275
+tg://proxy?server=152.175.65.20&port=20363&secret=eed6724e6c5da8dfce3e3e99d99b635866617a7572652e6d6963726f736f66742e636f6d
+tg://proxy?server=13.140.199.207&port=443&secret=ee964afbe47ebabbcdd35fce23aff4208c7777772e676f6f676c652e636f6d
 tg://proxy?server=xn---------------------------------chetori-ugkpercdi.gandhi-kimris-------www.0.ir.fuzqem.ir&port=6&secret=7gAAAAAAAAAAAAAAAAAAAABwZXRyb3ZpY2gucnU=
 tg://proxy?server=mci.vipvip.click&port=2096&secret=dd160838a564f13105a48bec969e3dc466
 tg://proxy?server=85.93.31.129&port=2053&secret=eedba2258697aaaa61f76a7d80b876fb60676f6f676c652e636f6d
@@ -41,10 +48,3 @@ tg://proxy?server=82.27.116.156&port=8888&secret=ee6c3a5ebbbcd7ace6a7b1db29e63cb
 tg://proxy?server=37.202.232.21&port=8443&secret=dd4265796f6e64746865626f7264657273
 tg://proxy?server=193.23.212.200&port=443&secret=ee3af44f54fb6bb24e664d38ffb1a7811974696765722e76656c7665746f616b2e776f726b
 tg://proxy?server=185.99.135.31&port=4430&secret=ee6f5287d83bff30ca701993886bb4acd67777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=176.98.181.232&port=444&secret=bbadf65cfea24fd89cdb7a158f04be41
-tg://proxy?server=146.103.57.52&port=443&secret=ee3f3029ccbc44a2e45ed7c195017c1dae617a7572652e6d6963726f736f66742e636f6d
-tg://proxy?server=142.0.198.228&port=32049&secret=ee70b00e141198aacd5804d0075fcecfc77777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=13.141.18.31&port=443&secret=ee311a6c83a4a8a58cb2f2b319f218f408617a7572652e6d6963726f736f66742e636f6d
-tg://proxy?server=88.198.11.59&port=443&secret=6df09696ed9579bc8a3bb0699d28dc06
-tg://proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=62.60.223.20&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
