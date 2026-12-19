@@ -1,6 +1,13 @@
+tg://proxy?server=91.234.147.101&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==
+tg://proxy?server=85.133.196.70&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=52.77.237.157&port=443&secret=eecc16c10c16dd8af59316237695ed7d39617a7572652e6d6963726f736f66742e636f6d
+tg://proxy?server=5.222.111.234&port=44300&secret=88e462779949db7ec888130660c40c77
+tg://proxy?server=5.222.109.80&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=212.24.100.75&port=8080&secret=847e320cf906b3a05b170812d38948a1
+tg://proxy?server=206.71.149.37&port=8080&secret=3XnnAQIAAQAH8AMDhuJMOt0
+tg://proxy?server=150.241.93.214&port=8443&secret=ee3e7707f4c18ec5580103dc91e2f5e98c706574726f766963682e7275
 tg://proxy?server=5.222.83.77&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=3.144.37.1&port=7891&secret=ddf8f3b96d9f797eb13cd9896becd8d28a
-tg://proxy?server=176.117.107.43&port=443&secret=ee7f0f154990e828414c55405dcc0f55a77777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=176.117.107.236&port=8880&secret=eea3ad3a16deb505183991846f3f336e667777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=176.117.107.227&port=8443&secret=NICETOMEETYOUAAAAAAAAA==
 tg://proxy?server=176.117.107.219&port=8443&secret=NICETOMEETYOUAAAAAAAAA==
@@ -41,10 +48,3 @@ tg://proxy?server=46.8.231.59&port=443&secret=ee1c895a14370b0fde4afbf6f75ab9db49
 tg://proxy?server=31.76.43.200&port=443&secret=ee91d3588c06eb5720dfec98b9b1cbef677368616e676861696175746f2e7275
 tg://proxy?server=194.110.210.200&port=443&secret=dd3fb350b32fe1428eb0a3d432f9db6b96
 tg://proxy?server=191.44.90.214&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275
-tg://proxy?server=185.166.152.208&port=8443&secret=eeda7b196690e0301b21c086c175f9165370312e696b6f726b612e736273
-tg://proxy?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-tg://proxy?server=146.103.41.211&port=443&secret=ee89b909cdd8c084a1c43921dc9ee18986636c6f7564666c6172652e636f6d
-tg://proxy?server=89.22.238.176&port=443&secret=dd5b0c39b910b34d85004e39e29d7399b7
-tg://proxy?server=85.133.196.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.196.75&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=82.27.116.168&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d
