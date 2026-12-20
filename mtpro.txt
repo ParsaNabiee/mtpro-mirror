@@ -1,4 +1,3 @@
-tg://proxy?server=plweb2.senkapopka.ru&port=8443&secret=ddbbb45dc0bb2d31c37c916fc5a7ee0ec6
 tg://proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=217.28.130.54&port=8443&secret=ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d
 tg://proxy?server=206.1.103.225&port=443&secret=ee0965fd0bb1f12f592af8b82c5d4fd2d07777772e676f6f676c652e636f6d
@@ -48,3 +47,4 @@ tg://proxy?server=91.98.110.59&port=8443&secret=dd104462821249bd7ac519130220c25d
 tg://proxy?server=195.26.26.139&port=8443&secret=010010111001011101001w
 tg://proxy?server=103.242.2.210&port=5071&secret=a5bd2c9d402e9ea748ee49c112d6080a
 tg://proxy?server=www.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
+tg://proxy?server=31.76.241.117&port=9443&secret=ee2728150856860d281b3336589e9e089f7275747562652e7275
