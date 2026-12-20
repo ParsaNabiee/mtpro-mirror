@@ -1,18 +1,17 @@
+tg://proxy?server=35.159.141.173&port=443&secret=ee2bc2fbc40e8802e7907cf64b415ee2f37777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=212.108.98.126&port=8443&secret=dd1603010200010001fc030386e24c3add
+tg://proxy?server=2.26.147.245&port=443&secret=ee1ea111de0ad024e24b9bf36998d1f1ee61646f2e67796172752e7275
 tg://proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=217.28.130.54&port=8443&secret=ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d
 tg://proxy?server=206.1.103.225&port=443&secret=ee0965fd0bb1f12f592af8b82c5d4fd2d07777772e676f6f676c652e636f6d
 tg://proxy?server=176.117.107.163&port=8080&secret=NICETOMEETYOUAAAAAAAAA==
 tg://proxy?server=144.202.7.234&port=443&secret=dd34efeb2189f8403594e86d7eb740813c
-tg://proxy?server=pine.kestrobyte.com&port=8443&secret=eebb6c6e55a42c1786df22e9ed2433991970696e652e6b657374726f627974652e636f6d
-tg://proxy?server=kamkamo.dada-co.info&port=2040&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=91.107.188.167&port=8880&secret=010010111001011101001w
 tg://proxy?server=206.71.158.23&port=2096&secret=7e46c440b7ad67520f7ae184478e79cd
 tg://proxy?server=2.27.27.142&port=7443&secret=ee3b44975bd676eb61cf63fa6a92b81df568692e626573747375726665722e7370616365
 tg://proxy?server=193.23.212.163&port=443&secret=eeea71e9682cc0567c88e93adf88a2ff686772616e6974652e64726966747175696c6c2e636c69636b
 tg://proxy?server=176.117.107.152&port=443&secret=ee9a205e18fce3b5211ff3e467fe0a53ac7777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=176.117.107.150&port=8443&secret=ee4afce1a4924c2f00217de07c295ac67c7777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=176.117.107.143&port=2525&secret=eee0232905d12a6933bafc5dc04626bba67777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=168.222.43.201&port=2096&secret=dd160838a564f13105a48bec969e3dc467
 tg://proxy?server=164.68.107.138&port=8443&secret=dde9ad509a2e191a42fdfbe0374593b0d8
 tg://proxy?server=nsmartdns.ariprivateservice.ir&port=20209&secret=d54545cd7edcc9ddafca7f3d8058711b
 tg://proxy?server=apocalipto.jeyko-max.info&port=44300&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -23,8 +22,6 @@ tg://proxy?server=52.77.237.157&port=443&secret=eecc16c10c16dd8af59316237695ed7d
 tg://proxy?server=5.222.111.234&port=44300&secret=88e462779949db7ec888130660c40c77
 tg://proxy?server=5.222.109.80&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=212.24.100.75&port=8080&secret=847e320cf906b3a05b170812d38948a1
-tg://proxy?server=206.71.149.37&port=8080&secret=3XnnAQIAAQAH8AMDhuJMOt0
-tg://proxy?server=150.241.93.214&port=8443&secret=ee3e7707f4c18ec5580103dc91e2f5e98c706574726f766963682e7275
 tg://proxy?server=5.222.83.77&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=3.144.37.1&port=7891&secret=ddf8f3b96d9f797eb13cd9896becd8d28a
 tg://proxy?server=176.117.107.236&port=8880&secret=eea3ad3a16deb505183991846f3f336e667777772e636c6f7564666c6172652e636f6d
@@ -48,3 +45,6 @@ tg://proxy?server=195.26.26.139&port=8443&secret=010010111001011101001w
 tg://proxy?server=103.242.2.210&port=5071&secret=a5bd2c9d402e9ea748ee49c112d6080a
 tg://proxy?server=www.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
 tg://proxy?server=31.76.241.117&port=9443&secret=ee2728150856860d281b3336589e9e089f7275747562652e7275
+tg://proxy?server=176.117.107.115&port=443&secret=ee06ab9fd9eca945e44ca64539da525b057777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=bay.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136261792e636f7276656c6c616e652e636f6d
+tg://proxy?server=ash.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136173682e636f7276656c6c616e652e636f6d
