@@ -1,3 +1,8 @@
+tg://proxy?server=212.108.98.24&port=8443&secret=dd1603010200010001fc030386e24c3add
+tg://proxy?server=212.108.98.125&port=8443&secret=dd1603010200010001fc030386e24c3add
+tg://proxy?server=2.31.245.59&port=8880&secret=NICETOMEETYOUAAAAAAAAA==
+tg://proxy?server=2.26.76.109&port=3443&secret=eeca183721155e2e599158bf934192f2fd326769732e7275
+tg://proxy?server=176.97.209.175&port=8443&secret=NICETOMEETYOUAAAAAAAAA==
 tg://proxy?server=35.159.141.173&port=443&secret=ee2bc2fbc40e8802e7907cf64b415ee2f37777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=212.108.98.126&port=8443&secret=dd1603010200010001fc030386e24c3add
 tg://proxy?server=2.26.147.245&port=443&secret=ee1ea111de0ad024e24b9bf36998d1f1ee61646f2e67796172752e7275
@@ -43,8 +48,3 @@ tg://proxy?server=144.31.235.196&port=443&secret=ebc827d6fc89b9506f04abbccc4a027
 tg://proxy?server=91.98.110.59&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=195.26.26.139&port=8443&secret=010010111001011101001w
 tg://proxy?server=103.242.2.210&port=5071&secret=a5bd2c9d402e9ea748ee49c112d6080a
-tg://proxy?server=www.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
-tg://proxy?server=31.76.241.117&port=9443&secret=ee2728150856860d281b3336589e9e089f7275747562652e7275
-tg://proxy?server=176.117.107.115&port=443&secret=ee06ab9fd9eca945e44ca64539da525b057777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=bay.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136261792e636f7276656c6c616e652e636f6d
-tg://proxy?server=ash.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136173682e636f7276656c6c616e652e636f6d
