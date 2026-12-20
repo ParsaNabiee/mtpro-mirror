@@ -1,3 +1,6 @@
+tg://proxy?server=nsmartdns.ariprivateservice.ir&port=20209&secret=d54545cd7edcc9ddafca7f3d8058711b
+tg://proxy?server=apocalipto.jeyko-max.info&port=44300&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=104.128.143.11&port=443&secret=ee87e50424f109c12021a671b23890588174676d742e61692d766962652d66696e2e7275
 tg://proxy?server=91.234.147.101&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==
 tg://proxy?server=85.133.196.70&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=52.77.237.157&port=443&secret=eecc16c10c16dd8af59316237695ed7d39617a7572652e6d6963726f736f66742e636f6d
@@ -45,6 +48,3 @@ tg://proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=5.222.84.142&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=46.8.231.59&port=443&secret=ee1c895a14370b0fde4afbf6f75ab9db497777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=31.76.43.200&port=443&secret=ee91d3588c06eb5720dfec98b9b1cbef677368616e676861696175746f2e7275
-tg://proxy?server=194.110.210.200&port=443&secret=dd3fb350b32fe1428eb0a3d432f9db6b96
-tg://proxy?server=191.44.90.214&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275
