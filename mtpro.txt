@@ -1,3 +1,13 @@
+tg://proxy?server=94.184.39.56&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=3.14.86.9&port=443&secret=a7c205bb67db4cae4fed803d7b88e83f
+tg://proxy?server=212.108.98.4&port=8443&secret=dd1603010200010001fc030386e24c3add
+tg://proxy?server=167.233.174.41&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=157.180.24.4&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33bc435b640b639bada97438
+tg://proxy?server=5.200.65.47&port=8443&secret=dd40816e8dd69bf78b2ee99214770a904c
+tg://proxy?server=185.206.171.83&port=8443&secret=2adab36179e7a39026adf74034615248
+tg://proxy?server=170.23.97.50&port=35098&secret=dd97a95b655f7ec1905fcad1e6994da6df
 tg://proxy?server=mt3.vormx.xyz&port=443&secret=ee8a15b35bbee630413053b19f9f8a40396d74332e766f726d782e78797a
 tg://proxy?server=91.98.103.237&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=62.60.223.65&port=8080&secret=104462821249bd7ac519130220c25d09
@@ -38,13 +48,3 @@ tg://proxy?server=nsmartdns.ariprivateservice.ir&port=20209&secret=d54545cd7edcc
 tg://proxy?server=apocalipto.jeyko-max.info&port=44300&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=104.128.143.11&port=443&secret=ee87e50424f109c12021a671b23890588174676d742e61692d766962652d66696e2e7275
 tg://proxy?server=91.234.147.101&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==
-tg://proxy?server=85.133.196.70&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=52.77.237.157&port=443&secret=eecc16c10c16dd8af59316237695ed7d39617a7572652e6d6963726f736f66742e636f6d
-tg://proxy?server=5.222.111.234&port=44300&secret=88e462779949db7ec888130660c40c77
-tg://proxy?server=5.222.109.80&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=212.24.100.75&port=8080&secret=847e320cf906b3a05b170812d38948a1
-tg://proxy?server=5.222.83.77&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=3.144.37.1&port=7891&secret=ddf8f3b96d9f797eb13cd9896becd8d28a
-tg://proxy?server=176.117.107.236&port=8880&secret=eea3ad3a16deb505183991846f3f336e667777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=176.117.107.227&port=8443&secret=NICETOMEETYOUAAAAAAAAA==
-tg://proxy?server=176.117.107.219&port=8443&secret=NICETOMEETYOUAAAAAAAAA==
