@@ -1,3 +1,10 @@
+tg://proxy?server=upd.road-digger.info&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk
+tg://proxy?server=91.107.180.53&port=443&secret=dd79e7010200010007f0030386e24c3add
+tg://proxy?server=65.21.227.200&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+tg://proxy?server=12.89-bar.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=11.89-bar.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=10.89-bar.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=1.petros-m.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=5.222.251.131&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=web.my-miner.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
 tg://proxy?server=null.nuvmox.ir&port=443&secret=ee1e2dff921d85016146ab41302e258e197777772e636c6f7564666c6172652e636f6d
@@ -41,10 +48,3 @@ tg://proxy?server=91.98.103.237&port=8443&secret=dd104462821249bd7ac519130220c25
 tg://proxy?server=62.60.223.65&port=8080&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=5.222.59.135&port=443&secret=NICETOMEETYOUAAAAAAAAA==
-tg://proxy?server=195.201.136.89&port=443&secret=ee40d950f9facb8a7f702cf9e0545e5c0165306530306530653065306530306530306530653030653064306430306530652e6972
-tg://proxy?server=178.105.44.45&port=8870&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=142.132.160.172&port=8880&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=terial.nofex-co.info&port=8770&secret=79e344818749bd7ac519130220c25d09
-tg://proxy?server=t.sibvpn.com&port=443&secret=ee37b4bdaa6b81324d07aa4ac9ec7ab431646c2e736f667439382e6972
-tg://proxy?server=chetko.space&port=443&secret=dd9a04242727dfa0a4a7c77e7813929c01
