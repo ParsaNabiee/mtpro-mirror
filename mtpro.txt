@@ -1,3 +1,6 @@
+tg://proxy?server=kurd.patrapramclick.xyz.ci&port=8443&secret=eea5d3358fe1565bb2e80c6d6a5197e5447777772e676f6f676c652e636f6d
+tg://proxy?server=31.56.229.80&port=443&secret=eea7f29c81d4b63e50f8a12c97b5e03d467777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=176.117.107.52&port=2053&secret=ee7075581aefdba4a28f1443d0d0b1d1167777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=api.my-miner.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
 tg://proxy?server=5.222.97.86&port=8888&secret=dd672b51f3a875e1c3f2bd5bb69fa4ba31
 tg://proxy?server=5.160.131.77&port=443&secret=eeb29543a0af6c4cc981d06b05608e25627777772e636c6f7564666c6172652e636f6d
@@ -45,6 +48,3 @@ tg://proxy?server=5.222.245.229&port=8443&secret=dd104462821249bd7ac519130220c25
 tg://proxy?server=www.mangom-kangom.info&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=5.222.247.140&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=176.117.107.234&port=8080&secret=ee91728efde83c047dfa7fe7aef8704f207777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=176.117.107.224&port=8443&secret=ee71107f66105a24d5b5a4e6589d815aac7777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=168.222.43.100&port=2096&secret=dd2f4dca2cf6d983909618db87256cf4b4
-tg://proxy?server=proxy.nizya.club&port=443&secret=ee05cf8e164f926f4a664b2404d276a1d670726f78792e6e697a79612e636c7562
