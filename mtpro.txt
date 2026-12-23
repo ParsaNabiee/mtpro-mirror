@@ -1,4 +1,11 @@
-tg://proxy?server=yakuz.road-digger.info&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk=
+tg://proxy?server=api.my-miner.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
+tg://proxy?server=5.222.97.86&port=8888&secret=dd672b51f3a875e1c3f2bd5bb69fa4ba31
+tg://proxy?server=5.160.131.77&port=443&secret=eeb29543a0af6c4cc981d06b05608e25627777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=195.26.26.141&port=8443&secret=dd83792b2c6f5c5bf45c2b96400ea85678
+tg://proxy?server=178.83.46.171&port=80&secret=eef207a0abf0679e199f29f7903f7d36d87777772e676f6f676c652e636f6d
+tg://proxy?server=178.83.45.180&port=2096&secret=dde21a520d4904cfabf6fa05ae4c460b75
+tg://proxy?server=176.117.107.197&port=443&secret=ee875404064023441f94e50bc1fb2aa7ea7570646174652e6d6963726f736f66742e636f6d
+tg://proxy?server=167.233.146.32&port=8880&secret=NICETOMEETYOUAAAAAAAAA==
 tg://proxy?server=nle1.orangesms.ir&port=443&secret=eeaf7cc52633834ca48fe88240a23e63eb706c61792e676f6f676c652e636f6d
 tg://proxy?server=8.89-bar.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=45.39.12.171&port=443&secret=ee8c50b3fdd53e2b51a59c5fb4c74419f47777772e636c6f7564666c6172652e636f6d
@@ -41,10 +48,3 @@ tg://proxy?server=176.117.107.234&port=8080&secret=ee91728efde83c047dfa7fe7aef87
 tg://proxy?server=176.117.107.224&port=8443&secret=ee71107f66105a24d5b5a4e6589d815aac7777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=168.222.43.100&port=2096&secret=dd2f4dca2cf6d983909618db87256cf4b4
 tg://proxy?server=proxy.nizya.club&port=443&secret=ee05cf8e164f926f4a664b2404d276a1d670726f78792e6e697a79612e636c7562
-tg://proxy?server=myweb.mangom-kangom.info&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.224.138&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.224.137&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=62.60.184.86&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=45.65.8.174&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
-tg://proxy?server=194.77.220.206&port=2096&secret=dd0c54ef4e88ffba2e14c710caeddb90e6
-tg://proxy?server=144.31.148.11&port=443&secret=db047914d9f76a203ca9e2d3d78edd03
