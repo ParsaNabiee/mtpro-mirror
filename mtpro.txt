@@ -1,3 +1,9 @@
+tg://proxy?server=bread.orchardloaf.com&port=8443&secret=eef50bcd871b08afe3a84c40f1c66492cf6d69737472696467652e76616c656e6361726f6173742e636f6d
+tg://proxy?server=87.248.129.48&port=8080&secret=104462821249bd7ac519130220c25d09
+tg://proxy?server=85.133.224.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=nl.trapxan.ir&port=443&secret=ee330e3647edeff4d8cc3407c71892d2a67777772e77696b6970656469612e6f7267
+tg://proxy?server=91.107.178.117&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw
+tg://proxy?server=162.55.191.224&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=108.130.22.147&port=23&secret=DDEED0E0E0DE0DE00e000e00e0ee0e0e02
 tg://proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c
 tg://proxy?server=vseti.cfd&port=443&secret=ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664
@@ -42,9 +48,3 @@ tg://proxy?server=5.222.205.226&port=52220&secret=GxTVZd1tL1UsCP7Z6FhuBA
 tg://proxy?server=5.222.120.220&port=52221&secret=GxTVZd1tL1UsCP7Z6FhuBA
 tg://proxy?server=204.168.142.52&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=185.178.73.116&port=443&secret=ee80678cc3ee2416c70495714449954ccd7777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=62.60.184.159&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=62.60.184.157&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=62.60.184.148&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=188.245.80.85&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=178.105.214.75&port=8443&secret=104462821249bd7ac519130220c25d09
