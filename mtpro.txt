@@ -1,3 +1,10 @@
+tg://proxy?server=s1.qrlink.my&port=443&secret=ee58c32eaf5c17d101679c31b3d3dbb5997777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=beest-sellerst.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
+tg://proxy?server=85.133.224.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=46.224.184.128&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=38.17.65.107&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ==
+tg://proxy?server=34.124.136.8&port=443&secret=ee3678f9514c9a622c37e9bdfec9d154ba7777772e6d6963726f736f66742e636f6d
+tg://proxy?server=167.233.36.86&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=62.60.184.87&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=45.38.60.220&port=443&secret=eeb575d84edca8549ef461f7a5a42befa67777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=206.1.103.249&port=443&secret=eef3a88388872505b2d3a62ffcbd39c7727777772e6d6963726f736f66742e636f6d
@@ -41,10 +48,3 @@ tg://proxy?server=194.77.220.194&port=2096&secret=dd7350ba5ede52b6e753f04ed863cc
 tg://proxy?server=116.203.30.103&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=olamo.rafkado-co.cyou&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk
 tg://proxy?server=91.107.191.94&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw
-tg://proxy?server=5.222.154.74&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=profil.awexai.ir&port=8442&secret=ee0127afa569e8db5d9b652ade0f4023657777772e62696e672e636f6d
-tg://proxy?server=95.216.141.178&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=94.183.203.127&port=443&secret=8ab657a7dc20c566dec2da8c37fca122
-tg://proxy?server=89.167.77.37&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=65.108.250.194&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=5.222.214.97&port=8443&secret=dd104462821249bd7ac519130220c25d09
