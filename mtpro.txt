@@ -1,7 +1,5 @@
+tg://proxy?server=89.167.121.119&port=2096&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=45.65.8.87&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
-tg://proxy?server=176.117.107.98&port=443&secret=ee12182379f46d4de48b2c627258e18e1f7570646174652e6d6963726f736f66742e636f6d
-tg://proxy?server=185.201.223.12&port=443&secret=dd91bca4be2237eadfed758b4d75ac3343
-tg://proxy?server=109.122.253.134&port=443&secret=dda44c259bcb6a7d9439863283c504efc5
 tg://proxy?server=thymeladle.com&port=8443&secret=ee3969bdb5490142fe6d6e510a530e73b061736862726f6f6b2e7061706572746561706f742e636f6d
 tg://proxy?server=brambleoven.com&port=8443&secret=ee3969bdb5490142fe6d6e510a530e73b070696e6572696467652e7061706572746561706f742e636f6d
 tg://proxy?server=88.99.188.5&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -48,3 +46,5 @@ tg://proxy?server=108.130.22.147&port=23&secret=DDEED0E0E0DE0DE00e000e00e0ee0e0e
 tg://proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c
 tg://proxy?server=vseti.cfd&port=443&secret=ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664
 tg://proxy?server=tvoi.click&port=443&secret=eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b
+tg://proxy?server=bistoo.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=65.108.241.50&port=8443&secret=dd104462821249bd7ac519130220c25d09
