@@ -1,8 +1,11 @@
+tg://proxy?server=91.107.151.209&port=443&secret=eedfe457cc357ec568fa0ef1721c06d1947777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=185.201.223.44&port=443&secret=eebf5cf4e66b5243559a908752d737f3a37777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=167.233.238.97&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=167.233.188.82&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=135.181.207.114&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=143.14.59.170&port=443&secret=ee315c9fab67820080a9fc5cb2fd8873b87777772e7370656564746573742e6e6574
 tg://proxy?server=p1.eyoo.org&port=443&secret=ee9064281b427863a8ae3e54ff44c970567777772e66616365626f6f6b2e636f6d
 tg://proxy?server=85.133.194.31&port=2020&secret=dd1603010200010001fc030386e24c3add
-tg://proxy?server=62.60.190.20&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=62.60.190.19&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=5.223.17.136&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
 tg://proxy?server=178.105.181.15&port=7713&secret=EAOncep6yQu6AFnyfAyF6g
 tg://proxy?server=167.233.180.234&port=8443&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=138.199.197.42&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -45,6 +48,3 @@ tg://proxy?server=46.224.184.128&port=8443&secret=dd104462821249bd7ac519130220c2
 tg://proxy?server=38.17.65.107&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ==
 tg://proxy?server=34.124.136.8&port=443&secret=ee3678f9514c9a622c37e9bdfec9d154ba7777772e6d6963726f736f66742e636f6d
 tg://proxy?server=167.233.36.86&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=62.60.184.87&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=45.38.60.220&port=443&secret=eeb575d84edca8549ef461f7a5a42befa67777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=206.1.103.249&port=443&secret=eef3a88388872505b2d3a62ffcbd39c7727777772e6d6963726f736f66742e636f6d
