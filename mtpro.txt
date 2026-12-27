@@ -1,3 +1,7 @@
+tg://proxy?server=ir.l0vi.info&port=443&secret=7oMClzQLLBZruPsHQt5bzRBpci5sMHZpLmluZm8
+tg://proxy?server=172.239.145.243&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=172.239.145.141&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=13.185.248.229&port=443&secret=ee9bf4fe22936db893f6a13b4fbc827d4a73746f726167652e676f6f676c65617069732e636f6d
 tg://proxy?server=95.179.145.62&port=8080&secret=7jKnzAc1VT9nNYmm6pnLt6F3d3cuYXBhcmF0LmNvbQ
 tg://proxy?server=95.135.125.218&port=8880&secret=eebb9eecc2a8ff90ac0428585aff7ce68c3131307330653065303065306530653077307730773077306530773077303065307730773030303030653065306530
 tg://proxy?server=62.60.190.18&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
@@ -44,7 +48,3 @@ tg://proxy?server=cedarbakes.com&port=8443&secret=eebd3a46a0ceff4894e2a14c9b2874
 tg://proxy?server=45.135.194.221&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
 tg://proxy?server=2.28.74.20&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=176.117.107.119&port=443&secret=ee82ccae06c75541c89c53e0d7600e41c07570646174652e6d6963726f736f66742e636f6d
-tg://proxy?server=16.170.221.209&port=22&secret=eE1fF64C1aF2531c83F8A953D737910b3E6B68616d656E65692e6972
-tg://proxy?server=tamarwood.com&port=8443&secret=eebd3a46a0ceff4894e2a14c9b28743dbd616c646572706174682e6272656e6b746563682e636f6d
-tg://proxy?server=studio.harborkiln.com&port=8443&secret=ee40f7bd6cd4fa5e3658f1b056776bee5962617972696467652e76616c656e6361726f6173742e636f6d
-tg://proxy?server=catalog.tamarwood.com&port=8443&secret=ee043f83af69788e6f32fbfc6b678b86de616c646572706174682e6272656e6b746563682e636f6d
