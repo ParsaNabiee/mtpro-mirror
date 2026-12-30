@@ -1,3 +1,6 @@
+tg://proxy?server=go.rebirthconnect.com&port=443&secret=ee2c4bbeca3fd78c78ba5cd10ffff74c86676f2e72656269727468636f6e6e6563742e636f6d
+tg://proxy?server=91.99.169.183&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=5.222.198.251&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=85.133.219.145&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.219.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.219.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -6,7 +9,6 @@ tg://proxy?server=85.133.200.13&port=8880&secret=79e344818749bd7ac519130220c25d0
 tg://proxy?server=85.133.196.130&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=62.60.223.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=213.207.241.22&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=209.248.31.139&port=443&secret=ee7e9582d4451bdfb04259dbf6ae12a7a57777772e6d6963726f736f66742e636f6d
 tg://proxy?server=157.228.143.221&port=443&secret=ee3065720ee365debf6e5c03df3dbf89d77777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=153.70.231.49&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd164726976652e676f6f676c652e636f6d
 tg://proxy?server=153.70.231.26&port=8443&secret=eea262a85059459051666c84c6cd173041786170692e6f7a6f6e2e7275
@@ -46,5 +48,3 @@ tg://proxy?server=5.222.254.35&port=8443&secret=dd104462821249bd7ac519130220c25d
 tg://proxy?server=5.222.243.42&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=176.117.107.62&port=443&secret=eee730d14a745626419b260a2d2fea2a847777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=176.117.107.182&port=8443&secret=ee1453174884bf681cb9d8306e6ce097057777772e636c6f7564666c6172652e636f6d
-tg://proxy?server=87.248.144.89&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.219.219&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
